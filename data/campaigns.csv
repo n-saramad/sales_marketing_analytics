@@ -1,0 +1,11 @@
+campaign_id,campaign_name,channel,campaign_spend
+C001,Google Search - Brand,Google Ads,12000
+C002,Google Search - Generic,Google Ads,18000
+C003,Facebook - Awareness,Meta Ads,9000
+C004,LinkedIn - B2B,LinkedIn,15000
+C005,Organic Search,Organic,0
+C006,Email Campaign,Email,3000
+C007,Referral Program,Referral,2000
+C008,Facebook - Retargeting,Meta Ads,7000
+C009,Google Display,Google Ads,8000
+C010,LinkedIn - Retargeting,LinkedIn,6000
